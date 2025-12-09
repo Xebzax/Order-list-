@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Orders — mngti apple ke (Admin)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0B5FFF;--border:#e5e7eb}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:#ffffff;font-family:Inter;color:#111}
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid var(--border)}
+.logo-mark{width:36px;height:48px;background:#111;border-radius:8px}
+.layout{display:flex;max-width:1100px;margin:28px auto;padding:0 20px;gap:24px}
+.sidebar{width:250px;padding:20px;background:#fbfbfb;border:1px solid var(--border);border-radius:8px}
+.content{flex:1}
+.page-title{font-family:Poppins;font-size:20px;margin-bottom:16px}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:18px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:12px;border-bottom:1px solid #f3f4f6;text-align:left}
+.status{padding:6px 10px;border-radius:8px;font-weight:600}
+.paid{background:#E9F7EF;color:#10621A}
+.pending{background:#FFF8E6;color:#8A5A00}
+.cancel{background:#FFF0F0;color:#C62828}
+.btn{padding:8px 12px;background:var(--primary);color:#fff;border-radius:8px;border:none}
+</style>
+</head>
+<body>
+<header class="header"><div style="display:flex;align-items:center;gap:12px"><div class="logo-mark"></div><div style="font-family:Poppins;font-weight:600">mngti <span style="color:var(--primary)">apple</span> <span style="color:#6B7280">ke</span></div></div><div>Admin</div></header>
+
+<div class="layout">
+  <aside class="sidebar"><nav><a href="#">Overview</a><a href="#">Products</a><a href="#" style="font-weight:600;color:var(--primary)">Orders</a></nav></aside>
+
+  <main class="content">
+    <div class="page-title">Orders</div>
+
+    <div class="card">
+      <table class="table">
+        <thead><tr><th>Order</th><th>Customer</th><th>Amount</th><th>Payment</th><th>Status</th><th>Date</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>#2045</td><td>John Mwangi</td><td>KES 55,000</td><td>M-PESA</td><td><span class="status paid">Paid</span></td><td>2025-01-12</td><td><a href="#" style="color:var(--primary)">View</a></td></tr>
+          <tr><td>#2044</td><td>Jane W</td><td>KES 68,000</td><td>M-PESA</td><td><span class="status pending">Pending</span></td><td>2025-01-11</td><td><a href="#" style="color:var(--primary)">View</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+</body>
+</html>
